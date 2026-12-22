@@ -1,10 +1,8 @@
-import time
+from QHive.Devices.DeviceClass import DeviceClass
 
-class VoltMeterClass():
-    def __init__(self, QHive, MACAddress, QBTNum):
-        self.QHive = QHive
-        self.MACAddress = MACAddress
-        self.QBTNum = QBTNum
+class VoltMeterClass(DeviceClass):
+    def __init__(self, QHive, MACAddress, QBTNum, Mode = False):
+        super().__init__(QHive, MACAddress, QBTNum, Mode)
 
     def ReadVoltage(self):
         return self.QHive.SendCommand("ReadVolt", self.QBTNum, 1.0, "N")

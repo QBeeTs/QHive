@@ -1,7 +1,7 @@
-import Devices.QHive as QH
-import Devices.PIDClass as PIDClass
-import Devices.IMUClass as IMUClass
-import Devices.ENVSensor as ENVClass
+import QHive.Devices.QHive as QH
+import QHive.Devices.PIDClass as PIDClass
+import QHive.Devices.IMUClass as IMUClass
+import QHive.Devices.ENVSensor as ENVClass
 
 import time
 AP = QH.QHive("COM6")

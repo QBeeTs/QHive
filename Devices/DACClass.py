@@ -1,10 +1,8 @@
-import time
+from QHive.Devices.DeviceClass import DeviceClass
 
-class DACClass():
-    def __init__(self, QHive, MACAddress, QBTNum):
-        self.QHive = QHive
-        self.MACAddress = MACAddress
-        self.QBTNum = QBTNum
+class DACClass(DeviceClass):
+    def __init__(self, QHive, MACAddress, QBTNum, Mode = False):
+        super().__init__(QHive, MACAddress, QBTNum, Mode)
 
     def SetVoltage(self, Channel, Value):
         if Channel == 0:

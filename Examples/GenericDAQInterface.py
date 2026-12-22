@@ -1,6 +1,6 @@
-import Devices.QHive as QH
-import Devices.PIDClass as PIDClass
-import Widgets.DAQWidget as DAQWid
+import QHive.Devices.QHive as QH
+import QHive.Devices.PIDClass as PIDClass
+import QHive.Widgets.DAQWidget as DAQWid
 import time
 
 from bokeh.layouts import column, row

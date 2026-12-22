@@ -1,8 +1,8 @@
-class ENVClass():
-    def __init__(self, QHive, MACAddress, QBTNum):
-        self.QHive = QHive
-        self.MACAddress = MACAddress
-        self.QBTNum = QBTNum
+from QHive.Devices.DeviceClass import DeviceClass
+
+class ENVClass(DeviceClass):
+    def __init__(self, QHive, MACAddress, QBTNum, Mode = False):
+        super().__init__(QHive, MACAddress, QBTNum, Mode)
 
     def GetTemperature(self):
         return self.QHive.SendCommand("GetT", self.QBTNum, 1.0, "N")["VF"]

@@ -1,7 +1,7 @@
-import Devices.QHive as QH
-import Devices.PPSClass as PPSClass
-import Devices.ENVSensor as ENVClass
-import Utilities.Stabilizer as Stabilizer
+import QHive.Devices.QHive as QH
+import QHive.Devices.PPSClass as PPSClass
+import QHive.Devices.ENVSensor as ENVClass
+import QHive.Utilities.Stabilizer as Stabilizer
 
 import time
 import numpy as np

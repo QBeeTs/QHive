@@ -1,8 +1,8 @@
-class IMUClass():
-    def __init__(self, QHive, MACAddress, QBTNum):
-        self.QHive = QHive
-        self.MACAddress = MACAddress
-        self.QBTNum = QBTNum
+from QHive.Devices.DeviceClass import DeviceClass
+
+class IMUClass(DeviceClass):
+    def __init__(self, QHive, MACAddress, QBTNum, Mode = False):
+        super().__init__(QHive, MACAddress, QBTNum, Mode)
 
     def GetAccel(self, Axis):
         if Axis == "X":

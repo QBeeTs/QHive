@@ -1,5 +1,5 @@
-import Devices.QHive as QH
-import Devices.WateringClass as Watering
+import QHive.Devices.QHive as QH
+import QHive.Devices.WateringClass as Watering
 import time
 
 MACAddress = "MACADDRESS"

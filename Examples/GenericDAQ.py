@@ -1,5 +1,5 @@
-import Devices.QHive as QH
-import Devices.PIDClass as PIDClass
+import QHive.Devices.QHive as QH
+import QHive.Devices.PIDClass as PIDClass
 import time
 
 MACAddress = "MACADDRESS"

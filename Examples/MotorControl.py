@@ -1,5 +1,5 @@
-import Devices.QHive as QH
-import Devices.MotorClass as MC
+import QHive.Devices.QHive as QH
+import QHive.Devices.MotorClass as MC
 import time
 
 MACAddress = "MACADDRESS"

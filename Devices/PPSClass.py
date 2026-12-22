@@ -1,11 +1,8 @@
-import time
-import QHive as QH
+from QHive.Devices.DeviceClass import DeviceClass
 
-class PPSClass():
-    def __init__(self, QHive, MACAddress, QBTNum):
-        self.QHive = QHive
-        self.MACAddress = MACAddress
-        self.QBTNum = QBTNum
+class PPSClass(DeviceClass):
+    def __init__(self, QHive, MACAddress, QBTNum, Mode = False):
+        super().__init__(QHive, MACAddress, QBTNum, Mode)
 
     def GetEnable(self):
         return self.QHive.SendCommand("GetEn", self.QBTNum, 1.0, "N")

@@ -1,5 +1,5 @@
-import Devices.QHive as QH
-import Devices.DACClass as DACClass
+import QHive.Devices.QHive as QH
+import QHive.Devices.DACClass as DACClass
 import time
 
 MACAddress = "MACADDRESS"

@@ -1,4 +1,4 @@
-import Devices.QHive as QH
+import QHive.Devices.QHive as QH
 import time
 
 AP = QH.QHive("COM6")

@@ -1,5 +1,5 @@
-import Devices.QHive as QH
-import Devices.ENVSensor as ENV
+import QHive.Devices.QHive as QH
+import QHive.Devices.ENVSensor as ENV
 import time
 
 MACAddress = "MACADDRESS"

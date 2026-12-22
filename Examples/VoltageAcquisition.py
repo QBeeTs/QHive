@@ -1,5 +1,5 @@
-import Devices.QHive as QH
-import Devices.VoltMeterClass as VoltMeterClass
+import QHive.Devices.QHive as QH
+import QHive.Devices.VoltMeterClass as VoltMeterClass
 import time
 
 MACAddress = "MACADDRESS"
